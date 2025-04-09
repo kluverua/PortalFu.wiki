@@ -1,3 +1,11 @@
-Welcome to the PortalFu wiki!
+Welcome to the PortalFu Turtle wiki!
 
-![Screenshot1](https://github.com/user-attachments/assets/f78f1909-a723-4bce-82a0-98ff26d35881)
+Improvements:
+
+- Remove outdated warning
+- fix Heartstone
+- Add Teleport: Alah'Thalas
+- Add Portal: Alah'Thalas
+- Add Guild Tabard item
+
+
